@@ -1,0 +1,46 @@
+{
+  "termos": {
+    "Special Attack": "Ataque Especial",
+    "Basic Attack": "Ataque Básico",
+    "Dodge": "Esquiva",
+    "Quick Assist": "Assistência Rápida",
+    "Chain Attack": "Ataque em Cadeia",
+
+    "Electric": "Elétrico",
+    "Fire": "Fogo",
+    "Ice": "Gelo",
+    "Physical": "Físico",
+    "Ether": "Éter",
+    "Frost Attribute": "Atributo Gélido",
+    "Anomaly": "Anomalia",
+    "Honed Edge": "Lâmina Afiada",
+    "Auric Ink": "Tinta Áurea",
+
+    "Attack": "Ataque",
+    "Support": "Suporte",
+    "Stun": "Atordoamento",
+    "Defense": "Defesa",
+    "Strike": "Golpe",
+    "Rupture": "Rutura",
+
+    "ATK": "ATQ",
+    "DEF": "DEF",
+    "HP": "PS",
+    "CRIT Rate": "Taxa de Crítico",
+    "CRIT DMG": "Dano Crítico",
+    "Percent ATK": "ATQ %",
+    "Percent DEF": "DEF %",
+    "Percent HP": "PS %",
+    "Energy Regen": "Regen. de Energia",
+    "Impact": "Impacto",
+    "PEN": "PEN",
+    "PEN Ratio": "Rácio de PEN",
+    "Anomaly Proficiency": "Proficiência de Anomalia",
+    "Anomaly Mastery": "Mestria de Anomalia",
+    "Electric DMG Bonus": "Bónus de Dano Elétrico",
+    "Fire DMG Bonus": "Bónus de Dano de Fogo",
+    "Ice DMG Bonus": "Bónus de Dano de Gelo",
+    "Physical DMG Bonus": "Bónus de Dano Físico",
+    "Ether DMG Bonus": "Bónus de Dano Éter"
+  }
+}

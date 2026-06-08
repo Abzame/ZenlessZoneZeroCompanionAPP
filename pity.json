@@ -1,0 +1,12 @@
+{
+    "banner1": {
+        "pity": 0,
+        "garantido": false,
+        "historico": []
+    },
+    "banner2": {
+        "pity": 0,
+        "garantido": false,
+        "historico": []
+    }
+}

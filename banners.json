@@ -1,0 +1,18 @@
+[
+  {
+    "id": "banner1",
+    "nome": "Starlight Billy",
+    "url_imagem": "https://raw.githubusercontent.com/Abzame/ZZZ-Task-Tracker/refs/heads/main/imagens/Starlight%20Billy.png",
+    "data_inicio": "2026-05-27",
+    "data_fim": "2026-06-16",
+    "ativo": true
+  },
+  {
+    "id": "banner2",
+    "nome": "Orphie and Magus",
+    "url_imagem": "https://raw.githubusercontent.com/Abzame/ZZZ-Task-Tracker/refs/heads/main/imagens/Orphie%20%26%20Magus.png",
+    "data_inicio": "2026-05-27",
+    "data_fim": "2026-06-16",
+    "ativo": true
+  }
+]

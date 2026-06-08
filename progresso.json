@@ -1,0 +1,53 @@
+{
+    "Anby Demara": {
+        "[1ª] Ataque Básico (Foco em Atordoamento)": false,
+        "[2ª] Especial Avançado (Gerar Energia)": false,
+        "[3ª] Subir para o Nível 50/60 (Impacto Base)": false,
+        "[4ª] Farmar Disco: Jazz Chocante": false
+    },
+    "Ellen Joe": {
+        "[4ª] Farmar Disco e upar os discos": false,
+        "[1ª] Maximizar Nível do Agente e Motor W": false,
+        "[2ª] Upar Passiva": false,
+        "[3ª] Upar as habilidades": false
+    },
+    "Alexandrina Sebastiane": {},
+    "Alice Thymefield": {
+        "prio_[1ª] Maximizar Nível do Agente e Motor W": false,
+        "prio_[2ª] Upar Passiva": false,
+        "prio_[3ª] Upar as habilidades": false,
+        "prio_[4ª] Farmar Disco e upar os discos": false,
+        "hab_Basic Attack - 12": false,
+        "hab_Special Attack - 12": false,
+        "hab_Chain Attack - 12": false,
+        "hab_Dodge - 11": false,
+        "hab_Quick Assist - 11": false
+    },
+    "Anton Ivanov": {},
+    "Aria": {},
+    "Asaba Harumasa": {},
+    "Astra Yao": {},
+    "Banyue": {},
+    "Big Bigger": {},
+    "Billy Kid": {},
+    "Burnice White": {},
+    "Caesar King": {},
+    "Cissia": {},
+    "Corin Wickes": {},
+    "Dialyn": {},
+    "Evelyn Chavalier": {},
+    "Grace Howard": {},
+    "Hoshimi Miyabi ": {},
+    "Hugo Vlad ": {},
+    "Jane Doe ": {},
+    "Ju Fufu": {},
+    "Koleda Belobog": {},
+    "Komano Manato": {},
+    "Lighter": {},
+    "Lucia": {},
+    "Luciana de Montefio": {},
+    "Nangong Yu": {
+        "[1ª] Maximizar Nível do Agente e Motor W": false,
+        "[4ª] Farmar Disco e upar os discos": false
+    }
+}
